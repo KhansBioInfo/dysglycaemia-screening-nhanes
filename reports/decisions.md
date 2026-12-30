@@ -1,0 +1,9 @@
+# Cohort and measurement decisions
+
+Proposed protocol for both cycles, pending a rerun on the full data.
+
+- **Study population.** Include adults aged 18 or older who completed the examination. Use the same rules in both cycles. Preserve the original DIQ010 = 2 analysis as a baseline for comparison.
+- **Borderline responses.** Use DIQ010 in {2, 3} for the proposed primary cohort because borderline is distinct from a reported diabetes diagnosis. Repeat with code 2 alone to quantify how selection changes the findings. Remove yes, refused, unknown and missing responses separately. Do not treat either cohort as unaware of all dysglycaemia. DIQ160 separately addresses prior awareness of prediabetes. See [2017–18](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm) and [2021–23](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/DIQ_L.htm).
+- **Missing outcome.** Remove missing LBXGH last because a measured value is required to assign the outcome. Do not impute the label. Compare age, sex and BMI by HbA1c availability among otherwise eligible people. Record the exact target cutoff and units from the current notebook before rebuilding either target.
+- **Blood pressure.** Average up to three available oscillometric readings for systolic and diastolic pressure separately, including the first. Leave the mean missing when all readings are missing. Apply the same rule to both cycles for comparability. This follows the general approach of [NCHS Data Brief 511, methods](https://www.cdc.gov/nchs/data/databriefs/db511.pdf). Check each BPXO file for invalid codes before calculating means.
+- **Reporting.** Count each exclusion at its first applicable step. Label sample counts and proportions as unweighted. Reserve population estimates for survey analysis. Use no HbA1c, diagnosis responses, identifiers, exam status or survey design fields as predictors.
